@@ -36,10 +36,10 @@
 * SubHalf
 
 ## ColorScale, AlphaScale
-# Scale_1
-# Scale_2
-# Scale_4
-# Divide_2
+* Scale_1
+* Scale_2
+* Scale_4
+* Divide_2
 
 ## ColorClamp, AlphaClamp
 If true, the output will be clamped to the interval [0, 1]
