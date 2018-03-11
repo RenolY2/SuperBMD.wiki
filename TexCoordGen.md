@@ -1,0 +1,50 @@
+## Type
+* Matrix3x4
+* Matrix2x4
+* Bump0
+* Bump1
+* Bump2
+* Bump3
+* Bump4
+* Bump5
+* Bump6 
+* Bump7
+* SRTG
+
+## Source
+* Position
+* Normal
+* Binormal
+* Tangent
+* Tex0
+* Tex1
+* Tex2
+* Tex3
+* Tex4
+* Tex5
+* Tex6
+* Tex7
+* TexCoord0
+* TexCoord1
+* TexCoord2
+* TexCoord3
+* TexCoord4
+* TexCoord5
+* TexCoord6
+* Color0
+* Color1
+
+## TexMatrixSource
+* Identity
+* TexMtx0
+* TexMtx1
+* TexMtx2
+* TexMtx3
+* TexMtx4
+* TexMtx5
+* TexMtx6
+* TexMtx7
+* TexMtx8
+* TexMtx9
+
+
